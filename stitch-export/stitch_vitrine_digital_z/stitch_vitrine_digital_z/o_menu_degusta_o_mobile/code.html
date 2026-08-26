@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Íz por Ian Baiocchi - O Menu Degustação</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1a1c1b",
+                        "on-primary-container": "#858383",
+                        "background": "#faf9f7",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2f3130",
+                        "secondary-fixed": "#ffddb6",
+                        "tertiary-fixed-dim": "#c8c6c2",
+                        "inverse-primary": "#c8c6c5",
+                        "on-secondary-container": "#785e3e",
+                        "surface-container-low": "#f4f3f1",
+                        "outline": "#747878",
+                        "secondary": "#735a3a",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary": "#000000",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-secondary-fixed-variant": "#594325",
+                        "inverse-on-surface": "#f1f1ef",
+                        "surface-dim": "#dadad8",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#efeeec",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fddab2",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "surface": "#faf9f7",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "primary": "#000000",
+                        "primary-container": "#1c1b1b",
+                        "on-background": "#1a1c1b",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-tint": "#5f5e5e",
+                        "tertiary-container": "#1b1c19",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "secondary-fixed-dim": "#e2c19b",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e5e2dd",
+                        "on-secondary-fixed": "#291801",
+                        "on-tertiary-fixed": "#1b1c19",
+                        "surface-bright": "#faf9f7",
+                        "surface-variant": "#e3e2e0",
+                        "on-tertiary-container": "#858480",
+                        "surface-container-high": "#e9e8e6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased font-body-md min-h-screen flex flex-col pt-16 pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-high text-primary dark:text-inverse-primary border-b border-outline-variant/30 docked full-width top-0 fixed flex justify-between items-center px-gutter w-full h-16 z-50">
+<button aria-label="Menu" class="w-11 h-11 flex items-center justify-center hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-on-surface-variant dark:text-on-surface-variant" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md tracking-tight">Íz por Ian Baiocchi</h1>
+<button aria-label="Shopping Bag" class="w-11 h-11 flex items-center justify-center hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-on-surface-variant dark:text-on-surface-variant" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<main class="flex-grow flex flex-col px-margin-mobile gap-12 mt-8">
+<section class="text-center">
+<h2 class="font-display-lg-mobile text-display-lg-mobile mb-4">Menu Degustação</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Uma jornada sensorial através da nossa culinária, explorando texturas, sabores e memórias.</p>
+</section>
+<section class="flex flex-col gap-12">
+<!-- Dish 1 -->
+<article class="flex flex-col gap-4">
+<img class="w-full aspect-[4/3] object-cover rounded shadow-sm bg-surface-container" data-alt="A macro shot of a delicate scallop crudo dish, beautifully plated on a minimalist ceramic dish. The scallops are translucent white, garnished with bright green micro-herbs, tiny edible flowers in pale pink, and glistening drops of golden olive oil. The background is a soft, blurred off-white surface, bathed in natural, diffused morning light. The overall aesthetic is highly sophisticated, clean, and modern fine-dining, emphasizing fresh textures and minimalist elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN8W_joIoOYBE_t2WBb6XJgSGFPlxkwSqrBPgyhJ7K3mvhOeRT3WgzAGlU99_ijnHfTE8l608xP2zQ8ZiB9HWWF3XZSJaS2phXMS7EUzHnHO3oZ_m8OuSgn2rm5tZINUlnIOwMYf2msEDmYD1fCIv25Ni0bSXaBvDsUawTIAJ0C2biI2qcaKFQHecr_sjg89aW2F5VebC_euJ5Zu1qbocmv8TY8L7SkxDkwrRSw1JEEn4Hmmryp59aNg"/>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm">Crudo de Vieiras</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Vieiras frescas, emulsão de cítricos, pó de algas e óleo de manjericão.</p>
+</div>
+</article>
+<!-- Dish 2 -->
+<article class="flex flex-col gap-4">
+<img class="w-full aspect-[4/3] object-cover rounded shadow-sm bg-surface-container" data-alt="A close-up, high-end food photograph of cashew tartare served on an artisanal dark stone plate. The finely diced cashew fruit is arranged in a perfect cylinder, topped with delicate toasted seeds and a translucent, glossy glaze. Drops of vibrant red chili oil dot the surrounding dark plate. The lighting is dramatic and focused on the dish, with deep shadows emphasizing the texture of the stone and the vibrant orange-yellow of the cashew. Minimalist, sophisticated culinary styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbPEDWgsYe6HUk8O4-_mHl76KuP8T7JUnJ7V854_1IruI3jyUEXT0ryGOy3PU9GdSuUBbkC8cfg9mHXozZun_G5pjTSj5dgrAC5sPDR8A2MBNEsR2BsJzzSYTgEHggFewStSHPpezzJhCkkUJZ5z8hhMPrnhuYpZM1lPqsAPZhJ5MkEbyiqpm-oxJeUtb266CvnAFPskOjpgg-vdEgqMNfpH1rCxCJTHr2jBnW4AjiI1xOpztugXKMlw"/>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm">Tartar de Caju</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Caju do cerrado, castanhas tostadas, pimenta biquinho e brotos frescos.</p>
+</div>
+</article>
+<!-- Dish 3 -->
+<article class="flex flex-col gap-4">
+<img class="w-full aspect-[4/3] object-cover rounded shadow-sm bg-surface-container" data-alt="A beautifully composed top-down shot of a confit Pirarucu fish fillet. The fish is pristine white, flaking perfectly, resting on a bed of vibrant green puree. Next to it are artfully arranged small, charred root vegetables and a drizzle of rich, dark jus. Served on a minimalist, off-white, wide-rimmed plate. The lighting is soft and directional, highlighting the succulent texture of the fish and the gloss of the sauce, set against a subtle, light-toned background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVJ0qiD107w1D35mzHWTLirMtz6ps-YP3CUmPtr4wAKOpljH7LRzprXAytRzNQKzW8oYnJ3wBKNa7DsqykmivwaHEJCV93ydEHKL9G-x_FCG4pfvgrcluGaxLauJ70DMm-ZrNCty2y3sPeTVfeEfcew3yIKPIRowlaMdBR0QulLqgBySE0SRIamH8smPd455J-xJjyOccCJeQZzkf7MHmK15_Kh97yO8HXy5Z54Wa0LkBUjuMi_RTvgw"/>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm">Pirarucu Confitado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pirarucu da Amazônia confitado, purê de raízes e demi-glace vegetal.</p>
+</div>
+</article>
+<!-- Dish 4 -->
+<article class="flex flex-col gap-4">
+<img class="w-full aspect-[4/3] object-cover rounded shadow-sm bg-surface-container" data-alt="An elegant fine-dining presentation of sliced duck breast (Magret de Pato). The duck is cooked perfectly medium-rare with a crispy, golden-brown skin, sliced and fanned out on a warm, earthy-toned ceramic plate. It is accompanied by a sleek line of dark, rich berry reduction and a small cluster of vibrant, green seasonal vegetables. The mood is sophisticated and warm, with directional lighting emphasizing the juicy texture of the meat and the glossy sauce." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC57nrAuf7u5GMiNHoYzRdFhRD3tKrbn7NjqkliPzb1pigzpTBfCYehtCb4KFllUJmZrOTefTD3Zy8se3BrF85gxi46b3J1qGcMXy7LKTxfZ_aF7KcaPp2yw3mpOKWMX413PTZIXfGusLUh5DtQ2c6KQkTdPm5aOfNEbQDsv8heLJ1mTJxp6Jo30mKnNfhY-2wcsWxH7_woYbDZW6hE7KU3hRjHENnJAL7XsrBgr7D6Ho308-RtrP9Q5A"/>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm">Magret de Pato</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Peito de pato selado, redução de frutas vermelhas e legumes sazonais na brasa.</p>
+</div>
+</article>
+<!-- Dish 5 -->
+<article class="flex flex-col gap-4">
+<img class="w-full aspect-[4/3] object-cover rounded shadow-sm bg-surface-container" data-alt="A conceptual dessert plate titled 'Textures of Chocolate'. The composition features various forms of high-quality dark chocolate: a smooth quenelle of mousse, shattered shards of tempered chocolate, a dusting of cocoa powder, and a small, delicate sponge cake, all arranged artistically on a matte black plate. The lighting is soft but precise, creating subtle reflections on the glossy chocolate shards. The overall feel is modern, indulgent, and masterfully crafted, with a sophisticated dark aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSN-DYBSdRTbXARa2RpcDET2maIbO_RL4uH2WurqTE9FkTK39EI2kxAqqkgivJfL-3LFmje9eQMAgboGqrejTyivxtMT98W2fchTe6zeDMNzEInQEh0-ZKt-O5lw6fd1Ng4_ZS1r0-3BzhZjcpEkHf0GiPi9LzIwVhJR9h9HOPkFPUDH4g5G4dVD65IsfdyLpI1meDeReD2agGT0vGoiR52R12EUdzIZ0jbEDNdk45xVvih8AIXLgGEA"/>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm">Texturas de Chocolate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Chocolate amargo em diferentes apresentações, com toque de flor de sal.</p>
+</div>
+</article>
+</section>
+<section class="mt-8 flex justify-center">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps uppercase w-full max-w-sm h-14 rounded flex items-center justify-center hover:bg-on-surface-variant transition-colors shadow-sm">
+                Reservar Mesa
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-transparent fixed bottom-8 right-8 z-50 flex flex-col gap-4 items-end docked full-width bottom-0 hidden md:flex">
+<!-- Floating WhatsApp Button (acting as FAB) -->
+<button aria-label="WhatsApp" class="bg-secondary text-on-secondary rounded-full p-4 flex items-center justify-center shadow-lg hover:scale-105 transition-transform active:scale-90 duration-100 w-14 h-14">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+<!-- Home Icon in Nav -->
+<button aria-label="Home" class="bg-surface-container text-on-surface-variant rounded-full p-4 flex items-center justify-center shadow hover:scale-105 transition-transform w-12 h-12">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</button>
+</nav>
+<!-- Mobile BottomNav (Visible only on md:hidden) -->
+<nav class="md:hidden fixed bottom-4 right-4 z-50 flex flex-col gap-4 items-end">
+<button aria-label="WhatsApp" class="bg-secondary text-on-secondary rounded-full p-4 flex items-center justify-center shadow-lg hover:scale-105 transition-transform active:scale-90 duration-100 w-[56px] h-[56px]">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</nav>
+</body></html>

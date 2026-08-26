@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Íz por Ian Baiocchi - Chef/Concept</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Libre+Caslon+Text:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2f3130",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#fddab2",
+                        "surface-container-high": "#e9e8e6",
+                        "surface-container": "#efeeec",
+                        "surface-bright": "#faf9f7",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-surface": "#1a1c1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "inverse-primary": "#c8c6c5",
+                        "surface": "#faf9f7",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#1b1c19",
+                        "surface-tint": "#5f5e5e",
+                        "on-primary-container": "#858383",
+                        "on-secondary-fixed": "#291801",
+                        "on-background": "#1a1c1b",
+                        "background": "#faf9f7",
+                        "on-secondary-container": "#785e3e",
+                        "on-tertiary-fixed": "#1b1c19",
+                        "tertiary-fixed-dim": "#c8c6c2",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-primary": "#ffffff",
+                        "secondary": "#735a3a",
+                        "primary-container": "#1c1b1b",
+                        "surface-container-low": "#f4f3f1",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#594325",
+                        "secondary-fixed-dim": "#e2c19b",
+                        "inverse-on-surface": "#f1f1ef",
+                        "on-tertiary-container": "#858480",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#1c1b1b",
+                        "outline": "#747878",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e5e2dd",
+                        "surface-dim": "#dadad8",
+                        "outline-variant": "#c4c7c7",
+                        "primary": "#000000",
+                        "surface-container-highest": "#e3e2e0",
+                        "tertiary": "#000000",
+                        "primary-fixed": "#e5e2e1",
+                        "secondary-fixed": "#ffddb6",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "surface-variant": "#e3e2e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #faf9f7; /* bg-surface */
+            color: #1a1c1b; /* text-on-surface */
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden pt-20">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-container text-primary dark:text-inverse-primary font-label-caps text-label-caps fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300" id="top-nav">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-20">
+<!-- Brand -->
+<a class="font-display-lg text-headline-sm tracking-tighter text-primary dark:text-inverse-primary hover:opacity-70 transition-opacity" href="#">
+                Íz por Ian Baiocchi
+            </a>
+<!-- Navigation Links -->
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Experience</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Menu</a>
+<a class="text-primary font-semibold border-b border-primary pb-1" href="#">Chef/Concept</a>
+</div>
+<!-- Trailing Action -->
+<a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-primary-container text-on-primary rounded hover:bg-opacity-90 transition-opacity uppercase tracking-widest text-xs font-semibold" href="#">
+                Book a Table
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="w-full">
+<!-- Hero Section: Chef Introduction -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 order-2 md:order-1 mt-8 md:mt-0">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-6">Ian Baiocchi</h1>
+<h2 class="font-headline-sm text-secondary mb-8">A journey of Cozinha Autoral</h2>
+<p class="font-body-lg text-on-surface-variant mb-6">
+                        Born from a deep reverence for the ingredients and cultural tapestry of Central Brazil, Ian Baiocchi’s culinary philosophy marries local terroir with meticulous European technique.
+                    </p>
+<p class="font-body-md text-on-surface-variant">
+                        His approach is not merely fusion; it is an intimate dialogue between the raw, earthy elements of the cerrado and the structured elegance of Iberian and Italian traditions.
+                    </p>
+</div>
+<div class="md:col-span-7 order-1 md:order-2">
+<div class="aspect-[3/4] md:aspect-[4/5] w-full overflow-hidden bg-surface-container-high rounded-sm">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out" data-alt="A striking portrait of Chef Ian Baiocchi in a sophisticated, minimalist kitchen environment. The lighting is dramatic yet soft, highlighting his focused expression and the crisp white of his chef's coat against a background of warm stone greys and subtle metallic textures. The mood is intense, artisanal, and refined, capturing the essence of high-end gastronomy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCsNj1zx1YcpGvI2-uHDyCkkiPXHGHNTdIyLDsNUJzIBpRJR8sbb2PmTuoVEBFiLG-4FY-IM2Lrz4U7ubts5zHuG8ot_XqFAjpNHspj1g5i9xrrowrTkahqXhk2S93H1xGywzKK1fwSCp3zu4PBTk27YNU8GYV0CiPGPXBRBNi9eStbX2n-P-Rpe8EUzmPtjCFhbHMhBI_et6VIAgr21wTRkyhhjEldFnFgw6XbryBZFkNocv-VOsUhQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Concept Section: The Essence of Íz -->
+<section class="bg-surface-container-low py-16 md:py-32">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+<h3 class="font-label-caps text-secondary mb-4 tracking-widest uppercase">The Concept</h3>
+<h2 class="font-headline-md text-primary">Brazilian Roots. Iberian Soul. Italian Precision.</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Concept Pillar 1 -->
+<div class="flex flex-col">
+<div class="aspect-square w-full overflow-hidden bg-surface-variant rounded-sm mb-6">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" data-alt="Close-up macro photography of raw, earthy ingredients native to the Brazilian cerrado. The composition features pequi and baru nuts on a textured stone surface, lit with warm, directional natural light that emphasizes their unique textures and rich organic colors. The style is minimalist and highly detailed, conveying a tactile connection to the earth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMd4rXraQtFtR87BC_y1sPmjCALQe5L07YO5aEIu4Q2i_PwuHBam9BcatBeE4gw0878XDKSuvg4ZnysaswnFjtX-qgP1a5Db_AmuOxHY9dJ726fbIxVzhXx2VIHj7hp0eultFLezycqz6FvpH9RC3yWW5dT9JcK9kdb-eVZ4zPtiMwGNBZvJqmS5FL0e5p_hcZZa0B4J87j55HYdjMrcBrnuYRTKZ2nLelE90p-95QR45JVA7YxfGv7Q"/>
+</div>
+<h4 class="font-headline-sm text-primary mb-3">Terroir do Cerrado</h4>
+<p class="font-body-md text-on-surface-variant">
+                            Rooted in Goiânia, Íz celebrates the unique biodiversity of the Cerrado. Native fruits, wild herbs, and regional proteins form the undeniable heart of our flavor profiles.
+                        </p>
+</div>
+<!-- Concept Pillar 2 -->
+<div class="flex flex-col mt-8 md:mt-16">
+<div class="aspect-square w-full overflow-hidden bg-surface-variant rounded-sm mb-6">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" data-alt="A beautifully plated dish showcasing Iberian culinary influence. A perfectly seared piece of fish rests atop a vibrant, saffron-infused sauce, garnished with delicate micro-greens. The plate is matte white, set against a dark, moody background. The lighting is sophisticated and moody, highlighting the gloss of the sauce and the texture of the fish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuXbvc7QTzdrnyH1BCqLUAxpVIjUwtnVsNlAY6XJFntm5DfdpOy4FhGb6IUd7dXdvgSGrMOraM2zKtsY3AP9CMIiI0IqYkKCxTWiuaytUMta1XOkT-EvOrkOsuXlBjSpWl_-V1hXvsBOAnJ1LoKRi2Ax4GHvOi7KeS_-rfaNbj4XZj2HjJ6I4MurTAxDugYNrzoFS0kkobGrb5LXjZR-g8E9asET4MkUuhB8iktvTAPCwjrkH5Fvn1Ug"/>
+</div>
+<h4 class="font-headline-sm text-primary mb-3">Iberian Influence</h4>
+<p class="font-body-md text-on-surface-variant">
+                            Drawing heavily from Portuguese and Spanish heritage, we embrace slow braises, cured meats, and robust spices, bringing depth and historical context to modern plates.
+                        </p>
+</div>
+<!-- Concept Pillar 3 -->
+<div class="flex flex-col mt-8 md:mt-32">
+<div class="aspect-square w-full overflow-hidden bg-surface-variant rounded-sm mb-6">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" data-alt="Action shot of a chef's hands delicately placing a final garnish on handmade pasta using tweezers. The scene captures the precision of Italian culinary technique within a modern, minimalist kitchen setting. The lighting is clean and bright, focusing entirely on the intricate details of the pasta and the deliberate movement of the chef." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGjosA4AjlCMPonFy1ex2tU_RXpM7UmcrnMHODUHRv4HeBlcrz5qIWRg6rgq-1Jhyc3lRIWl_M4E2EO-s_XquDMEY-M7LooBQR3lL6JJgkf0VsfsQX4GsALbRvQAz2xe22ZLznyrCPZilb-3iH9wO36KJ58RecZFxFZUl6UqJT1PZm1wTsInr1xFlcyxbsrTnKoBd2yIVg1I6sOL-p1bIgixSU7oLuLgpXYFX1M25gpXvg-aVaJ10o0g"/>
+</div>
+<h4 class="font-headline-sm text-primary mb-3">Italian Technique</h4>
+<p class="font-body-md text-on-surface-variant">
+                            The rigor of Italian culinary tradition provides the structural backbone of our menu. Handmade pastas and precise execution ensure every element sings with clarity.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Space Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-32">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 pr-0 md:pr-12">
+<h3 class="font-label-caps text-secondary mb-4 tracking-widest uppercase">The Atmosphere</h3>
+<h2 class="font-headline-md text-primary mb-6">A Canvas for Gastronomy</h2>
+<p class="font-body-lg text-on-surface-variant mb-6">
+                         The physical space of Íz is designed as an extension of the culinary philosophy. Sophisticated minimalism allows the food to take center stage, while tactile materials—wood, stone, and linen—create an environment of grounded luxury.
+                     </p>
+<a class="inline-flex items-center font-label-caps text-primary hover:text-secondary transition-colors border-b border-primary hover:border-secondary pb-1 mt-4 uppercase" href="#">
+                         Explore the Experience <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="order-1 md:order-2 mb-8 md:mb-0">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-high rounded-sm">
+<img class="w-full h-full object-cover" data-alt="Interior wide shot of a high-end, minimalist restaurant dining room. The aesthetic features sophisticated, earthy tones with warm stone grey walls, sleek charcoal furniture, and expansive windows letting in soft natural light. The tables are dressed with simple white linens and subtle, architectural floral arrangements. The mood is exclusive, serene, and exquisitely refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb0mE5fvWhrbNald4aA5HLezkjrQJLJUkaN0w4HuuDs4YjCNtS8S_DBh7aXt6HRfbaJ3Mr9vBpdrknWJvCqXYRHev0T3bS1uJOxSkjAmOr0nSahYOWDq99SBbBYGLFT9Rz2R9WxJErH9O-KzRU2uiRedp9vK4Jv7hIDN1HqewWDUynBuBAI8QxWQTckyyGoM3x8vEr_cF-USToipBcwxMyXpuYaCVP4nFTF86pafaqdM1NizOlb2CSaw"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-lowest text-primary dark:text-inverse-primary font-body-md text-body-md w-full py-20 bg-surface-container-high dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Brand Column -->
+<div class="flex flex-col space-y-4">
+<span class="font-display-lg text-headline-sm text-primary">Íz por Ian Baiocchi</span>
+<p class="text-on-surface-variant text-sm mt-4">
+                    © 2024 Íz por Ian Baiocchi. Setor Marista, Goiânia.
+                </p>
+</div>
+<!-- Links Column -->
+<div class="flex flex-col space-y-3">
+<a class="text-on-surface-variant hover:text-primary transition-colors w-fit" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors w-fit" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors w-fit" href="#">Privacy Policy</a>
+</div>
+<!-- Action/Info Column -->
+<div class="flex flex-col space-y-3 items-start md:items-end">
+<a class="inline-flex items-center justify-center px-6 py-3 bg-primary-container text-on-primary rounded hover:bg-opacity-90 transition-opacity uppercase tracking-widest text-xs font-semibold mb-4" href="#">
+                    Reservations
+                </a>
+<p class="text-on-surface-variant text-sm text-right">
+                    Rua 1129, 146 - St. Marista<br/>Goiânia - GO, 74175-140
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for top nav
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('top-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.style.backgroundColor = 'rgba(250, 249, 247, 0.95)'; // slightly more opaque on scroll
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.style.backgroundColor = 'rgba(250, 249, 247, 0.8)';
+            }
+        });
+    </script>
+</body></html>

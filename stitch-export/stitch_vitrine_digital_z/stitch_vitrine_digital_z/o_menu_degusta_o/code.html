@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu Degustação - Íz por Ian Baiocchi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "inverse-surface": "#2f3130",
+                      "on-error": "#ffffff",
+                      "secondary-container": "#fddab2",
+                      "surface-container-high": "#e9e8e6",
+                      "surface-container": "#efeeec",
+                      "surface-bright": "#faf9f7",
+                      "on-primary-fixed-variant": "#474746",
+                      "on-surface": "#1a1c1b",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#444748",
+                      "inverse-primary": "#c8c6c5",
+                      "surface": "#faf9f7",
+                      "error-container": "#ffdad6",
+                      "tertiary-container": "#1b1c19",
+                      "surface-tint": "#5f5e5e",
+                      "on-primary-container": "#858383",
+                      "on-secondary-fixed": "#291801",
+                      "on-background": "#1a1c1b",
+                      "background": "#faf9f7",
+                      "on-secondary-container": "#785e3e",
+                      "on-tertiary-fixed": "#1b1c19",
+                      "tertiary-fixed-dim": "#c8c6c2",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "on-primary": "#ffffff",
+                      "secondary": "#735a3a",
+                      "primary-container": "#1c1b1b",
+                      "surface-container-low": "#f4f3f1",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#594325",
+                      "secondary-fixed-dim": "#e2c19b",
+                      "inverse-on-surface": "#f1f1ef",
+                      "on-tertiary-container": "#858480",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#1c1b1b",
+                      "outline": "#747878",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#e5e2dd",
+                      "surface-dim": "#dadad8",
+                      "outline-variant": "#c4c7c7",
+                      "primary": "#000000",
+                      "surface-container-highest": "#e3e2e0",
+                      "tertiary": "#000000",
+                      "primary-fixed": "#e5e2e1",
+                      "secondary-fixed": "#ffddb6",
+                      "on-tertiary-fixed-variant": "#474743",
+                      "surface-variant": "#e3e2e0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg-mobile": [
+                              "Libre Caslon Text"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased pt-20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+<a class="font-display-lg text-headline-sm tracking-tighter text-primary dark:text-inverse-primary hover:opacity-70 transition-opacity" href="#">
+                Íz por Ian Baiocchi
+            </a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Experience</a>
+<a class="font-label-caps text-label-caps text-primary font-semibold border-b border-primary pb-1" href="#">Menu</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Chef/Concept</a>
+</div>
+<button class="bg-primary-container text-on-primary font-label-caps text-label-caps py-3 px-6 rounded-none hover:opacity-70 transition-opacity flex items-center gap-2">
+                Book a Table
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 md:py-32 text-center">
+<h4 class="font-label-caps text-label-caps text-secondary mb-6 tracking-[0.2em]">A Jornada Gastronômica</h4>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8 max-w-3xl mx-auto leading-tight">
+                Menu Degustação em 3 Etapas
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+                Uma seleção curada pelo Chef Ian Baiocchi, celebrando ingredientes sazonais e a riqueza da culinária autoral. Uma experiência pensada para despertar os sentidos.
+            </p>
+<div class="inline-block border border-outline-variant/50 px-8 py-4 bg-surface-container-low">
+<p class="font-body-md text-body-md text-primary font-medium">Valor por pessoa: R$ 380</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">*Harmonização de vinhos opcional (R$ 220)</p>
+</div>
+</section>
+<!-- Menu Content -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-32">
+<!-- Etapa 1: Entradas -->
+<div class="mb-24 md:mb-32">
+<div class="flex flex-col md:flex-row gap-12 items-start">
+<div class="w-full md:w-1/3 sticky top-32">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Primeiro Ato</span>
+<h2 class="font-headline-md text-headline-md text-primary border-b border-outline-variant/30 pb-4 mb-6">Entradas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Leveza e frescor para preparar o paladar. Destacamos o uso de brotos locais e a delicadeza dos frutos do mar frescos.
+                        </p>
+</div>
+<div class="w-full md:w-2/3 flex flex-col gap-12">
+<!-- Item 1 -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 border border-outline-variant/20 hover:border-outline-variant/50 transition-colors">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Crudo de Vieiras</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">Opção 1</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Vieiras frescas marinadas em cítricos da estação, emulsão de azeite defumado, ovas de truta e crocante de tapioca negra.
+                            </p>
+<div class="w-full h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="Close up food photography of raw scallops crudo beautifully plated on a minimalist white ceramic dish. Garnished with bright orange trout roe, delicate microgreens, and a drizzle of golden smoked olive oil. High-end fine dining presentation. Soft, natural directional lighting highlighting the textures. Shot top-down with a shallow depth of field. Modern, light mode aesthetic, sophisticated mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfuJ1nwMj6XfwN4N0Ytf2YcIvQti2H35peZEDpKl9dbv4GdfaaEPt75GYPM-1wrkCHmB5bHpDAUM5S47tmHycwyg9NmNfBPcjNQHlsMwyHrICU24mJiY2-Cu2woOkQ3V4uprLq20BFePm-4WwlkvuPmFCw0AXA-iq-kvpBzMMCMk-PbKEjANpcJdY__hBKS9GLZnXcoU4drUT46qtjz-VgsQ7G4IaLvGLe1DAPp6vh_Xw8DXuZTnx9Bg"/>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 border border-outline-variant/20 hover:border-outline-variant/50 transition-colors">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Tartar de Caju</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">Opção 2</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Caju fresco texturizado, castanha-do-pará tostada, pimenta biquinho e emulsão de coentro. Uma abordagem vegetal intensa.
+                            </p>
+<div class="w-full h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="Exquisite food photography of a vibrant yellow cashew tartar, elegantly molded into a perfect cylinder in the center of a shallow, textured earth-toned bowl. Garnished with tiny red biquinho peppers and a vibrant green cilantro emulsion. Fine dining plating, minimalist background. Crisp, bright lighting emphasizing freshness and organic colors. High end gastronomic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXICrbX51PTUo0SWGa_nkL8ZkMPvTXp-bRfMIiCd9SpdCJc2SVz09_92eVLMnX6nXXqPwZ9it1p20D6PbJY7pkAIxMSyqrjycWjlKOHU8gAFDMDJSywIkBJr3Ebzwi_pKQLcHpqesRd2jAE05O6GC_BJ6--L4qHE7cyH-aXxmUAmcj2qxS9Pv1twZDWkq8B3aXPvqWdkRekBI_9lZ6cGRgS2XLgwJBLwZ21K1fb6QqDEIHhQbLL-LFRg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Etapa 2: Prato Principal -->
+<div class="mb-24 md:mb-32">
+<div class="flex flex-col md:flex-row-reverse gap-12 items-start">
+<div class="w-full md:w-1/3 sticky top-32">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Segundo Ato</span>
+<h2 class="font-headline-md text-headline-md text-primary border-b border-outline-variant/30 pb-4 mb-6">Prato Principal</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            O ápice da experiência. Sabores profundos, cocções lentas e a fusão perfeita entre a técnica francesa e a alma brasileira.
+                        </p>
+</div>
+<div class="w-full md:w-2/3 flex flex-col gap-12">
+<!-- Item 1 -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 border border-outline-variant/20 hover:border-outline-variant/50 transition-colors">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Pirarucu Confitado</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">Opção 1</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Lombo de pirarucu confitado em manteiga de garrafa, purê de banana-da-terra defumada, farofa de aviú e jus de tucupi negro.
+                            </p>
+<div class="w-full h-80 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="Gourmet food photography of a thick cut of confit Pirarucu fish resting on a smooth, vibrant yellow smoked plantain purée. Accompanied by a delicate crispy aviú farofa and a deep dark tucupi sauce reduction. Served on a dark slate plate to contrast the colors. Sophisticated fine dining lighting, rich textures, modern minimalist composition, high culinary art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWsOsvdZoV_xPPLcfeiNh5ETJgH2RG_Dh-ogwMInh-Frv2KquOhOWDZeleFn2EYtSUdqwOtil30lk9XPkiOlhgNfAd3XS-1314VF-tOZQe9TM0FFrJR8QpMJMnXgNwaIyairi-oMHp1sdCvd-hvm4BGdX3qiM2KG3jPNO1ViphL2-CtF0LDJF6AZYVQKFvFxbGmkSZY0W-ytcCA4ZJcCc0thgzdk4l4wjDVS7ZO1c1G2gxDqQPY90u5g"/>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 border border-outline-variant/20 hover:border-outline-variant/50 transition-colors">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Magret de Pato</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">Opção 2</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Peito de pato grelhado ao ponto rosé, demi-glace de jabuticaba, mousseline de raízes brasileiras e crocante de couve.
+                            </p>
+<div class="w-full h-80 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="Elegant plating of medium-rare duck breast sliced and fanned out over a creamy, pale root vegetable mousseline. Drizzled with a glossy, dark purple jabuticaba demi-glace. Garnished with shatteringly crisp kale leaves. Presented on a wide-rimmed warm grey plate. High contrast lighting accentuating the succulent meat and reflective sauce. Fine dining restaurant atmosphere, light mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc46iByA8AuKByXS-5aOb3KznvSKcPgKG6-r5SVoHO7Si0fnnhnq4wOLGaa1XRGqmGLVd0B5HcnKUqg37ZGLVaRVGCkfgk8xdO2fabOUD1W2LFtO_EODZ12DTwW2MI3TnVo5q1o57Ot9MXEgJO6fuACwqpejCqfQkjjqy8upruuu0CAxBdLEddxisPDHOqoZ9033vbgPzM_cf2TPPRWerRGwCw_aHM-YUM9QMyQhYMsqn3ItyGRiFzXw"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Etapa 3: Sobremesa -->
+<div>
+<div class="flex flex-col md:flex-row gap-12 items-start">
+<div class="w-full md:w-1/3 sticky top-32">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Ato Final</span>
+<h2 class="font-headline-md text-headline-md text-primary border-b border-outline-variant/30 pb-4 mb-6">Sobremesa</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            O desfecho doce. Texturas contrastantes e o dulçor equilibrado, reverenciando ingredientes singulares.
+                        </p>
+</div>
+<div class="w-full md:w-2/3 flex flex-col gap-12">
+<!-- Item 1 -->
+<div class="group relative bg-surface-container-lowest p-8 md:p-10 border border-outline-variant/20 hover:border-outline-variant/50 transition-colors">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Texturas de Chocolate e Cumaru</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">Opção 1</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Ganache intensa de chocolate amazônico 70%, sorvete de cumaru, tuile de cacau e praliné de castanhas brasileiras.
+                            </p>
+<div class="w-full h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="Decadent fine dining dessert photography. A complex chocolate composition featuring dark, glossy ganache, a perfect scoop of pale cumaru ice cream, fragile cocoa tuiles, and crumbled praline scattered artfully. Served on a matte white plate. Dramatic yet soft lighting highlighting the contrasting textures of the glossy chocolate and matte elements. Sophisticated, minimalist presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo5sh5GnqrIgKYRWeYaXWTg64vgEWliWXgWgCH5vf5M8SjnQLjrTz72O1Rzds_sMU4M9jLPp94SbGgwPZzTqbkIlkVZ3pUatgvTLLmv-no31D1PQwkqdHdcsGW6eBqKXaIckwNzhiBWJm-L2WRy_PpsZthRXeNzCSKekPAA51ZFOT03J0CN7SkmtHMkQsKvqlrTB1j2T0ziRgNi5oVerHHIrerG7Fpvr2_iiYSDB1-HXPAE4jzKgFUfg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Chef's Note -->
+<section class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop pb-32 text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6" style="font-variation-settings: 'FILL' 0;">restaurant</span>
+<p class="font-display-lg text-headline-sm text-primary mb-4 italic">
+                "Nosso menu é vivo. Ele muda conforme a terra nos oferece seus melhores frutos. Cada etapa é uma história."
+            </p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">- Chef Ian Baiocchi</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-surface-container-high dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Brand -->
+<div class="mb-8 md:mb-0">
+<h2 class="font-display-lg text-headline-sm text-primary mb-4">Íz por Ian Baiocchi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Íz por Ian Baiocchi. Setor Marista, Goiânia.</p>
+</div>
+<!-- Links -->
+<div class="flex flex-col gap-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Facebook</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+<!-- Address / Contact -->
+<div class="flex flex-col gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Rua 1129, nº 146 - Setor Marista<br/>
+                    Goiânia - GO, 74310-060
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                    Reservas: (62) 3092-5177
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

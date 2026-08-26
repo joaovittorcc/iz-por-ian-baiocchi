@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservations - Íz por Ian Baiocchi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Libre+Caslon+Text:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1a1c1b",
+                    "on-primary-container": "#858383",
+                    "background": "#faf9f7",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2f3130",
+                    "secondary-fixed": "#ffddb6",
+                    "tertiary-fixed-dim": "#c8c6c2",
+                    "inverse-primary": "#c8c6c5",
+                    "on-secondary-container": "#785e3e",
+                    "surface-container-low": "#f4f3f1",
+                    "outline": "#747878",
+                    "secondary": "#735a3a",
+                    "outline-variant": "#c4c7c7",
+                    "tertiary": "#000000",
+                    "on-primary-fixed-variant": "#474746",
+                    "on-secondary-fixed-variant": "#594325",
+                    "inverse-on-surface": "#f1f1ef",
+                    "surface-dim": "#dadad8",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#efeeec",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fddab2",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e3e2e0",
+                    "on-tertiary-fixed-variant": "#474743",
+                    "surface": "#faf9f7",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "primary": "#000000",
+                    "primary-container": "#1c1b1b",
+                    "on-background": "#1a1c1b",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-tint": "#5f5e5e",
+                    "tertiary-container": "#1b1c19",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "secondary-fixed-dim": "#e2c19b",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#e5e2dd",
+                    "on-secondary-fixed": "#291801",
+                    "on-tertiary-fixed": "#1b1c19",
+                    "surface-bright": "#faf9f7",
+                    "surface-variant": "#e3e2e0",
+                    "on-tertiary-container": "#858480",
+                    "surface-container-high": "#e9e8e6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col pt-16 pb-24 md:hidden">
+<!-- TopAppBar (Mobile) -->
+<header class="fixed top-0 w-full z-50 bg-surface flex justify-between items-center px-gutter h-16 border-b border-outline-variant/30">
+<button aria-label="Menu" class="text-on-surface-variant hover:opacity-70 transition-opacity w-11 h-11 flex items-center justify-center -ml-3">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-md text-headline-md text-primary tracking-tight">
+            Íz por Ian Baiocchi
+        </div>
+<button aria-label="Shopping Bag" class="text-on-surface-variant hover:opacity-70 transition-opacity w-11 h-11 flex items-center justify-center -mr-3">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow px-margin-mobile pt-8 flex flex-col gap-12">
+<!-- Header -->
+<section class="text-center flex flex-col gap-4">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary">Reservations</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Join us for an unforgettable culinary experience.</p>
+</section>
+<!-- Reservation Form -->
+<section class="bg-surface-container-low p-6 rounded-xl flex flex-col gap-6 shadow-sm border border-outline-variant/20">
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault(); alert('Reservation Requested');">
+<!-- Date Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface" for="res-date">Date</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="calendar_today">calendar_today</span>
+<input class="w-full bg-surface border border-outline-variant rounded-DEFAULT h-12 pl-10 pr-4 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="res-date" name="res-date" required="" type="date"/>
+</div>
+</div>
+<!-- Guests Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface" for="res-guests">Guests</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="group">group</span>
+<select class="w-full bg-surface border border-outline-variant rounded-DEFAULT h-12 pl-10 pr-4 font-body-md text-body-md text-on-surface appearance-none focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-colors" id="res-guests" name="res-guests" required="">
+<option value="1">1 Guest</option>
+<option selected="" value="2">2 Guests</option>
+<option value="3">3 Guests</option>
+<option value="4">4 Guests</option>
+<option value="5">5+ Guests</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Time Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface">Time</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="h-11 border border-outline-variant rounded-DEFAULT font-body-md text-body-md text-on-surface hover:bg-surface-variant focus:bg-primary focus:text-on-primary focus:border-primary transition-colors" type="button">19:00</button>
+<button class="h-11 border border-outline-variant rounded-DEFAULT font-body-md text-body-md text-on-surface hover:bg-surface-variant focus:bg-primary focus:text-on-primary focus:border-primary transition-colors" type="button">19:30</button>
+<button class="h-11 border border-outline-variant rounded-DEFAULT font-body-md text-body-md text-on-surface hover:bg-surface-variant focus:bg-primary focus:text-on-primary focus:border-primary transition-colors" type="button">20:00</button>
+<button class="h-11 border border-outline-variant rounded-DEFAULT font-body-md text-body-md text-on-surface hover:bg-surface-variant focus:bg-primary focus:text-on-primary focus:border-primary transition-colors" type="button">20:30</button>
+<button class="opacity-50 cursor-not-allowed" disabled="" type="button">21:00</button>
+<button class="h-11 border border-outline-variant rounded-DEFAULT font-body-md text-body-md text-on-surface hover:bg-surface-variant focus:bg-primary focus:text-on-primary focus:border-primary transition-colors" type="button">21:30</button>
+</div>
+</div>
+<!-- Personal Info -->
+<div class="flex flex-col gap-4 mt-2 pt-6 border-t border-outline-variant/30">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface" for="res-name">Name</label>
+<input class="w-full bg-surface border-0 border-b border-outline-variant h-11 px-0 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-0 outline-none transition-colors bg-transparent rounded-none" id="res-name" name="res-name" placeholder="First and Last Name" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface" for="res-email">Email</label>
+<input class="w-full bg-surface border-0 border-b border-outline-variant h-11 px-0 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-0 outline-none transition-colors bg-transparent rounded-none" id="res-email" name="res-email" placeholder="your@email.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface" for="res-phone">Phone</label>
+<input class="w-full bg-surface border-0 border-b border-outline-variant h-11 px-0 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-0 outline-none transition-colors bg-transparent rounded-none" id="res-phone" name="res-phone" placeholder="+55 (00) 00000-0000" required="" type="tel"/>
+</div>
+</div>
+<button class="w-full h-12 bg-primary text-on-primary font-label-caps text-label-caps rounded-DEFAULT mt-4 hover:opacity-90 transition-opacity flex items-center justify-center gap-2" type="submit">
+                    Request Reservation
+                </button>
+</form>
+</section>
+<!-- Location & Hours -->
+<section class="flex flex-col gap-6 pb-8">
+<div class="h-48 rounded-xl overflow-hidden bg-surface-variant relative shadow-sm border border-outline-variant/10">
+<img alt="Map Location" class="w-full h-full object-cover grayscale opacity-80 mix-blend-multiply" data-alt="A high-quality, top-down minimalist street map centered on a sophisticated urban neighborhood. The map uses a light-mode color scheme with subtle warm stone and off-white tones, reflecting an elegant, artisanal vibe. Roads are thin lines in deep charcoal, and the focal point is marked with a subtle muted gold indicator. The lighting is bright and clean." data-location="Goiânia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVtOj_aL8benM7P7U364EaEYsS0C9eFv4FzO09gQ6RDbxc0pZ0pGUCyays1PYcAThKE9xwWwCDrciAkduX9SLJB9ReJTEoX7rV5AjW0h9SxJ2n3rtk-16fb_BrgwaQvOaoKYJt0pM50i5M5DLhwV1MLsvDO15xOTWrt36eNzT2_Bwin2PPrxinYNtEGXsSAzV5NjNchWEE3b-9HWjLd2jClMa80yLtFxPjHfwVjkzGGqnwqt8PqbZXCg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent flex items-end p-4">
+<p class="font-body-md text-body-md text-primary font-bold">R. 1129, 146 - S. Marista<br/>Goiânia - GO, 74063-020</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col gap-4 border border-outline-variant/20">
+<h3 class="font-headline-sm text-headline-sm text-primary">Hours</h3>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="font-body-md text-body-md text-on-surface-variant">Tue - Thu</span>
+<span class="font-body-md text-body-md text-on-surface">19:00 - 23:30</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="font-body-md text-body-md text-on-surface-variant">Fri - Sat</span>
+<span class="font-body-md text-body-md text-on-surface">19:00 - 00:00</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Sunday</span>
+<span class="font-body-md text-body-md text-on-surface">12:00 - 16:00</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating WhatsApp Button -->
+<a aria-label="Contact on WhatsApp" class="fixed bottom-24 right-6 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform z-40" href="#">
+<span class="material-symbols-outlined" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant/30 h-16 flex justify-around items-center px-4 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 text-primary" href="#">
+<div class="bg-secondary/10 w-12 h-8 rounded-full flex items-center justify-center mb-1">
+<span class="material-symbols-outlined" data-icon="calendar_today" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+</div>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+</a>
+</nav>
+<script>
+        // Simple script to handle time button selection
+        document.addEventListener('DOMContentLoaded', () => {
+            const timeButtons = document.querySelectorAll('button[type="button"]:not([disabled])');
+            timeButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset all
+                    timeButtons.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+                        b.classList.add('text-on-surface', 'border-outline-variant');
+                    });
+                    // Set active
+                    btn.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+                    btn.classList.remove('text-on-surface', 'border-outline-variant');
+                });
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A Origem - Ian Baiocchi &amp; Conceito</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#1a1c1b",
+                      "on-primary-container": "#858383",
+                      "background": "#faf9f7",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#e5e2e1",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#2f3130",
+                      "secondary-fixed": "#ffddb6",
+                      "tertiary-fixed-dim": "#c8c6c2",
+                      "inverse-primary": "#c8c6c5",
+                      "on-secondary-container": "#785e3e",
+                      "surface-container-low": "#f4f3f1",
+                      "outline": "#747878",
+                      "secondary": "#735a3a",
+                      "outline-variant": "#c4c7c7",
+                      "tertiary": "#000000",
+                      "on-primary-fixed-variant": "#474746",
+                      "on-secondary-fixed-variant": "#594325",
+                      "inverse-on-surface": "#f1f1ef",
+                      "surface-dim": "#dadad8",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#efeeec",
+                      "on-tertiary": "#ffffff",
+                      "secondary-container": "#fddab2",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e3e2e0",
+                      "on-tertiary-fixed-variant": "#474743",
+                      "surface": "#faf9f7",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#444748",
+                      "primary": "#000000",
+                      "primary-container": "#1c1b1b",
+                      "on-background": "#1a1c1b",
+                      "on-primary-fixed": "#1c1b1b",
+                      "surface-tint": "#5f5e5e",
+                      "tertiary-container": "#1b1c19",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "secondary-fixed-dim": "#e2c19b",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#e5e2dd",
+                      "on-secondary-fixed": "#291801",
+                      "on-tertiary-fixed": "#1b1c19",
+                      "surface-bright": "#faf9f7",
+                      "surface-variant": "#e3e2e0",
+                      "on-tertiary-container": "#858480",
+                      "surface-container-high": "#e9e8e6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg-mobile": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden md:hidden">
+<!-- Header (Shared Component) -->
+<header class="bg-surface dark:bg-surface-container-high text-primary dark:text-inverse-primary docked full-width top-0 border-b border-outline-variant/30 flat no shadows flex justify-between items-center px-gutter w-full h-16 sticky z-40 transition-colors duration-300" id="main-header">
+<button class="h-11 w-11 flex items-center justify-center text-on-surface-variant hover:opacity-70 transition-opacity active:scale-95 duration-150 rounded-full focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary tracking-tight truncate flex-1 text-center font-bold">
+            Íz por Ian Baiocchi
+        </h1>
+<button class="h-11 w-11 flex items-center justify-center text-on-surface-variant hover:opacity-70 transition-opacity active:scale-95 duration-150 rounded-full focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full h-[530px] min-h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 bg-cover bg-center z-0" data-alt="A striking black and white portrait of a chef in a minimalist kitchen setting, dramatic lighting highlighting the texture of his chef's coat and intense focus, deep shadows, bright highlights, sophisticated and refined aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCGs8c3fwlhJmCefmL87VVUCZNHVjx-uAMhmn2I8kVMbtpGkHfpQpqU7XIioAPUHkoIPeww4-FFoAYIpm_kbMGtu6GIrxb8scM9DNY_J34NJJy4alFsk1TDdPtH0swEpI9QeZ-796YudB0n_vrlhX1KoECu73OzsrUZ5RnOLqBEdQLfHSjPqadmYvnFTZXlOgKMjHekRhY0S20Ow1ivZbaSO4zl_2Yo8UzVLT3D9PMr3vK-kXV9x1doyA')">
+<!-- Subtle overlay to ensure text readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile pb-12 flex flex-col gap-unit">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary drop-shadow-md">
+                     A Origem
+                 </h2>
+<p class="font-label-caps text-label-caps text-primary tracking-widest uppercase">
+                     Ian Baiocchi &amp; Conceito
+                 </p>
+</div>
+</section>
+<!-- A Jornada (The Journey) -->
+<section class="px-margin-mobile py-16 bg-surface-container-lowest">
+<div class="flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md text-primary">A Jornada</h3>
+<div class="w-12 h-[1px] bg-outline-variant"></div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    The path to culinary excellence is rarely a straight line. It is a winding journey through tradition, innovation, and an unwavering commitment to the craft. Ian Baiocchi's story begins with deep roots in Brazilian soil, enriched by rigorous classical training in the kitchens of Europe. This synthesis of local soul and global technique forms the foundation of every dish.
+                </p>
+</div>
+</section>
+<!-- The Concept Pillars -->
+<section class="px-margin-mobile py-16 bg-surface-container-low flex flex-col gap-12">
+<div class="text-center mb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">The Concept</h3>
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Three Pillars</p>
+</div>
+<!-- Pillar 1: Terroir -->
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-square relative rounded overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A macro shot of rich, dark Brazilian soil cupped in hands, dramatic lighting, high contrast black and white with subtle earthy brown tones, conveying raw nature and origin, sophisticated minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuSBgzUm32woVmVLJpbF8B8wRC3BxnBYFNnc5CMBsJvWZS7PURvqqcaeJZDX6UwSKVjnTy-i9TIMi4fXTuAcY4rQxPy8o8g6KFrlHM7U0h4RK8F5yoiDoHWTr1cl4LOEXQfIGNDclJ607vvpnT13qFSxWLYc_uWmnrLvRJqWf4ImNmgC4bMBiDuz2M5qrD_EmjLCldeK8j3aFju51mBpfclTOycMdIRYfo8h8j-FXf_MYRGgduizfHmg"/>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Terroir</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Honoring the raw, organic materials of Brazil. We source with deep respect for the land and the seasons, allowing the natural essence of each ingredient to dictate the menu.</p>
+</div>
+</div>
+<!-- Pillar 2: Influence -->
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-square relative rounded overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Abstract architectural photography of classic Italian or Iberian stone arches blending with modern brutalist concrete lines, monochromatic with high contrast, suggesting a blend of old world tradition and contemporary design, highly refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWadYfItpvCNW5ixUGp3s1U--62jpDg2KEak2AvpNLbA5Aew0Z_KHayZKLwg00Hmu2RMZsSAsbVT6QoZMQCWOljg08RATO47HiUJCQNJ2VMxkuFLB5HLRFgutkqd5cxxQtlJ2EL5zuXTzVrABXBMUMLZipJAGW0t6Efr1WXHB7rw_-kAHkXE67JaOSPfoJnoj06oNA_C1XlyD2pdFZWt5JEKF8fjEpESPeOSdvWAc2xLMvayJYhqCm4A"/>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Influence</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">A dialogue between heritage and modernity. We draw upon classic European culinary architecture—Iberian fire, Italian soul—and interpret it through a contemporary, minimalist lens.</p>
+</div>
+</div>
+<!-- Pillar 3: Technique -->
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-square relative rounded overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Close up of a chef's hands delicately placing a tiny garnish with precision tweezers on a minimalist ceramic plate, stark white background, crisp focus, highlighting meticulous skill and intellectual approach to food plating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwRxvaFEOlNdnHokQ5NdyVnheOSu_Epxo5ivzk0wyxZsGEDJfecPYFpv7aT0bfsQkMZfzP5pzTef8pdUrGmaQoU9nREpig8ohdDh1VFzJvlotUoVO6GN72RkqVrVYilYbrbB_ADPER0cWTNRI4Eu4-E4_rK8kqhxGzaMCVOQ0X-OWq2goESZMOn6xguu7j2qCedZNTslx4QcGRR4y-3TMxwSwbBXhpjw3xJ6RxAmnowRfPSNRHGI_BTA"/>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Technique</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">The relentless pursuit of perfection. Every element is subject to rigorous precision, transforming simple ingredients into complex, intellectual sensory experiences.</p>
+</div>
+</div>
+</section>
+<!-- The Atmosphere Preview -->
+<section class="px-margin-mobile py-20 bg-surface">
+<div class="flex flex-col gap-8 items-center text-center">
+<h3 class="font-headline-md text-headline-md text-primary">The Atmosphere</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                     Designed to slow time, our space reflects the same sophisticated minimalism found on the plate. Earthy textures meet refined elegance.
+                 </p>
+<div class="w-full aspect-video relative rounded overflow-hidden mt-4">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A wide shot of a high-end minimalist restaurant interior, featuring raw stone textures, warm wood accents, expansive whitespace, soft warm lighting, empty tables set impeccably, conveying exclusivity and tranquility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Ja2_Dj3w6wi4qPPAiKLidoT2Zhy4gDcRfOpfciSVc4ewrK9L-u56PM-Du6Wh9RCYSIOsrp4Bsa2Sp9FAWgafjOrOOYDf3BknqGTYaGj0PFa7XRQg8RY_A9iDvtWcCbplwJ53UTgGqo9ea-PBaIsAhTej-NgT9FPQzlGn_w1WluFX8Ls2VUbjlOX-RXc7rA8V2Y89y3XmivBNolgSfSZAtBY_OB6vEH68Mb1Wa-Wz9P43hlO2vFnCYQ"/>
+</div>
+<button class="mt-8 bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-widest px-8 py-4 rounded h-[44px] flex items-center justify-center hover:bg-surface-tint transition-colors w-full sm:w-auto">
+                     Explore The Space
+                 </button>
+</div>
+</section>
+<!-- Bottom Spacer to prevent FAB overlap -->
+<div class="h-24"></div>
+</main>
+<!-- Floating Action Button (WhatsApp) -->
+<button aria-label="Contact via WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white rounded-full p-4 shadow-lg h-[56px] w-[56px] flex items-center justify-center hover:scale-105 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#25D366] focus:ring-offset-surface">
+<svg class="bi bi-whatsapp" fill="currentColor" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"></path>
+</svg>
+</button>
+<script>
+        // Optional: Add simple header scroll effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-surface/90', 'backdrop-blur-sm');
+                header.classList.remove('bg-surface');
+            } else {
+                header.classList.remove('bg-surface/90', 'backdrop-blur-sm');
+                header.classList.add('bg-surface');
+            }
+        });
+    </script>
+</body></html>

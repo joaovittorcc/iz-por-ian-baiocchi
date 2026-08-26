@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta name="robots" content="noindex, nofollow">
+<title>Íz por Ian Baiocchi - Menu Degustação | Vitrine Digital</title>
+<link rel="stylesheet" href="dist/output.css">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<style>
+    .demo-nota { background: #1a1c1b; color: #faf9f7; }
+</style>
+</head>
+<body id="top" class="bg-background text-on-background font-body-md antialiased min-h-screen">
+
+<!-- Aviso de demonstração -->
+<div class="demo-nota text-xs text-center py-2 px-4 relative z-[60]">
+    CARDÁPIO DEMONSTRATIVO — Pratos e fotos são exemplos ilustrativos do formato. O menu degustação real do Íz será cadastrado pela casa.
+</div>
+
+<!-- TopNavBar (Desktop) -->
+<nav class="hidden md:flex justify-between items-center w-full px-margin-desktop py-5 max-w-container-max mx-auto glass-surface top-0 sticky border-b border-outline-variant/30 z-50">
+    <a href="#top" class="font-display-lg text-headline-sm tracking-tight text-primary hover:opacity-70 transition-opacity">Íz por Ian Baiocchi</a>
+    <div class="flex gap-gutter items-center font-label-caps text-label-caps">
+        <a class="text-on-surface-variant hover:text-primary transition-colors" href="#menu-container" onclick="irParaMenu(); return false;">Menu</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors" href="#origem" onclick="irParaOrigem(); return false;">Origem</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors" href="#reservas" onclick="irParaReservas(); return false;">Reservas</a>
+    </div>
+    <button onclick="abrirWhatsappGenerico('Olá! Vim pelo site do Íz e gostaria de reservar uma mesa.')" class="bg-primary text-on-primary font-label-caps text-label-caps uppercase px-6 py-3 hover:bg-on-surface-variant transition-colors">
+        Reservar pelo WhatsApp
+    </button>
+</nav>
+
+<!-- Hero / Home -->
+<header class="relative w-full h-[560px] md:h-[720px] min-h-[420px] flex items-end md:items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-surface-variant">
+        <img class="w-full h-full object-cover" alt="Prato autoral do Íz por Ian Baiocchi — imagem ilustrativa gerada por IA, não é uma foto real de um prato servido na casa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEb3Rxopnqct7lELdZoPy_69n3zomt2ELJbhhB8uRWIJCbd-368sR647wB3QSNYb2m20oC7C-VBEoEppme5gp46k-9dahBwb7cJwmyWkR22pedokyKkp2ck4H-tIhTyYA4XTHznSwLcEGZobq8Rr7fvGTPLpxzwwDgjzqr5XvY6ZX-ZhDSTI_DumajqZMjGfUeRsqfdDMHdEQSzY2pUA-cHfhkCJ3a8vq8UALhLIZbLhZPVa-hw71iVQ">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-t from-on-background/90 via-on-background/50 to-on-background/10"></div>
+    <div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop py-12 md:py-0 max-w-container-max mx-auto text-center flex flex-col items-center gap-6">
+        <span class="font-label-caps text-label-caps text-secondary-fixed-dim uppercase tracking-[0.2em]">Alta gastronomia autoral</span>
+        <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-surface max-w-3xl">
+            Onde o autoral encontra a essência
+        </h1>
+        <p class="font-body-lg text-body-lg text-surface/90 max-w-2xl">
+            Uma jornada gastronômica que celebra as raízes brasileiras com a precisão da técnica ibero-italiana — assinada pelo chef Ian Baiocchi.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3 mt-2">
+            <span class="flex items-center gap-1 bg-surface/15 border border-surface/30 backdrop-blur-md text-surface font-label-caps text-label-caps px-4 py-2">
+                <span class="material-symbols-outlined text-[16px]">location_on</span> Setor Marista, Goiânia
+            </span>
+            <span class="flex items-center gap-1 bg-surface/15 border border-surface/30 backdrop-blur-md text-surface font-label-caps text-label-caps px-4 py-2">
+                <span class="material-symbols-outlined text-[16px]">star</span> 4,7 no Google (1,7 mil avaliações)
+            </span>
+            <span class="flex items-center gap-1 bg-surface/15 border border-surface/30 backdrop-blur-md text-surface font-label-caps text-label-caps px-4 py-2">
+                <span class="material-symbols-outlined text-[16px]">photo_camera</span> 129,7 mil no Instagram
+            </span>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-4 mt-4">
+            <button onclick="abrirWhatsappGenerico('Olá! Vim pelo site do Íz e gostaria de reservar uma mesa.')" class="bg-primary text-on-primary font-label-caps text-label-caps uppercase px-8 py-4 hover:bg-on-surface-variant transition-colors">
+                Reservar pelo WhatsApp
+            </button>
+            <button onclick="irParaMenu()" class="border border-surface/60 text-surface font-label-caps text-label-caps uppercase px-8 py-4 hover:bg-surface/10 transition-colors">
+                Ver o Menu Degustação
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="w-full">
+    <!-- O Menu -->
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-20 md:py-32 text-center">
+        <span class="font-label-caps text-label-caps text-secondary mb-4 tracking-[0.2em] uppercase block">A Jornada Gastronômica</span>
+        <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 max-w-3xl mx-auto">
+            Menu Degustação em 3 Etapas
+        </h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-8">
+            O Íz não trabalha com cardápio à la carte: cada visita é uma seleção autoral do chef Ian Baiocchi, servida em três atos — entrada, prato principal e sobremesa.
+        </p>
+        <div class="inline-block border border-outline-variant/50 px-8 py-4 bg-surface-container-low mb-16">
+            <p class="font-body-md text-body-md text-primary">Investimento a partir de R$200 por pessoa</p>
+            <p class="font-label-caps text-label-caps text-on-surface-variant mt-2">Valores e disponibilidade sob consulta pelo WhatsApp</p>
+        </div>
+
+        <!-- Navegação entre etapas -->
+        <div id="etapa-nav" class="flex flex-wrap justify-center gap-2 mb-16">
+            <a href="#entradas" class="snap-start bg-primary text-on-primary px-5 py-2 font-label-caps text-label-caps uppercase transition-colors">Entradas</a>
+            <a href="#principal" class="snap-start bg-surface-container-high text-on-surface hover:bg-surface-variant px-5 py-2 font-label-caps text-label-caps uppercase transition-colors">Prato Principal</a>
+            <a href="#sobremesa" class="snap-start bg-surface-container-high text-on-surface hover:bg-surface-variant px-5 py-2 font-label-caps text-label-caps uppercase transition-colors">Sobremesa</a>
+        </div>
+
+        <div id="menu-container" class="text-left">
+            <!-- Renderizado dinamicamente por js/main.js a partir de window.PRODUTOS -->
+        </div>
+
+        <button onclick="abrirWhatsappGenerico('Olá! Vim pelo site do Íz e gostaria de reservar uma mesa para o Menu Degustação.')" class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-on-surface-variant text-on-primary font-label-caps text-label-caps uppercase px-8 py-4 transition-colors mt-4">
+            Reservar Mesa pelo WhatsApp
+        </button>
+    </section>
+
+    <!-- Origem / Chef -->
+    <section id="origem" class="scroll-mt-24 bg-surface-container-low py-20 md:py-32">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-20 md:mb-32">
+                <div class="md:col-span-5 order-2 md:order-1 mt-8 md:mt-0">
+                    <span class="font-label-caps text-label-caps text-secondary mb-4 tracking-[0.2em] uppercase block">Ian Baiocchi &amp; Conceito</span>
+                    <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">A Origem</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        O Íz é assinado pelo chef Ian Baiocchi: cozinha brasileira, de leve inspiração ibérico-italiana, apresentada em um menu degustação de três etapas.
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Segundo o próprio perfil da casa no Instagram, o menu de três etapas é uma das expressões mais autênticas da cozinha do chef — um convite para experimentar, em uma única sentada, a leitura autoral do Íz sobre o Brasil.
+                    </p>
+                </div>
+                <div class="md:col-span-7 order-1 md:order-2">
+                    <div class="aspect-[3/4] md:aspect-[4/5] w-full overflow-hidden bg-surface-container-high">
+                        <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out" alt="Retrato ilustrativo de chef em cozinha autoral — imagem de demonstração gerada por IA, não é uma foto real do chef Ian Baiocchi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCsNj1zx1YcpGvI2-uHDyCkkiPXHGHNTdIyLDsNUJzIBpRJR8sbb2PmTuoVEBFiLG-4FY-IM2Lrz4U7ubts5zHuG8ot_XqFAjpNHspj1g5i9xrrowrTkahqXhk2S93H1xGywzKK1fwSCp3zu4PBTk27YNU8GYV0CiPGPXBRBNi9eStbX2n-P-Rpe8EUzmPtjCFhbHMhBI_et6VIAgr21wTRkyhhjEldFnFgw6XbryBZFkNocv-VOsUhQ">
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+                <h3 class="font-label-caps text-label-caps text-secondary mb-4 tracking-widest uppercase">O Conceito</h3>
+                <h2 class="font-headline-md text-headline-md text-primary">Raízes brasileiras. Alma ibérica. Precisão italiana.</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-20 md:mb-32">
+                <div class="flex flex-col">
+                    <div class="aspect-square w-full overflow-hidden bg-surface-variant mb-6">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" alt="Ingredientes do Cerrado — imagem ilustrativa gerada por IA" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMd4rXraQtFtR87BC_y1sPmjCALQe5L07YO5aEIu4Q2i_PwuHBam9BcatBeE4gw0878XDKSuvg4ZnysaswnFjtX-qgP1a5Db_AmuOxHY9dJ726fbIxVzhXx2VIHj7hp0eultFLezycqz6FvpH9RC3yWW5dT9JcK9kdb-eVZ4zPtiMwGNBZvJqmS5FL0e5p_hcZZa0B4J87j55HYdjMrcBrnuYRTKZ2nLelE90p-95QR45JVA7YxfGv7Q">
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-primary mb-3">Terroir do Cerrado</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Raízes em Goiânia: frutas nativas, ervas silvestres e proteínas regionais formam o coração do sabor do Íz.</p>
+                </div>
+                <div class="flex flex-col md:mt-16">
+                    <div class="aspect-square w-full overflow-hidden bg-surface-variant mb-6">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" alt="Prato com influência ibérica — imagem ilustrativa gerada por IA" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuXbvc7QTzdrnyH1BCqLUAxpVIjUwtnVsNlAY6XJFntm5DfdpOy4FhGb6IUd7dXdvgSGrMOraM2zKtsY3AP9CMIiI0IqYkKCxTWiuaytUMta1XOkT-EvOrkOsuXlBjSpWl_-V1hXvsBOAnJ1LoKRi2Ax4GHvOi7KeS_-rfaNbj4XZj2HjJ6I4MurTAxDugYNrzoFS0kkobGrb5LXjZR-g8E9asET4MkUuhB8iktvTAPCwjrkH5Fvn1Ug">
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-primary mb-3">Influência Ibérica</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Cocções lentas, curas e temperos marcantes trazem profundidade e contexto histórico aos pratos.</p>
+                </div>
+                <div class="flex flex-col md:mt-32">
+                    <div class="aspect-square w-full overflow-hidden bg-surface-variant mb-6">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000" alt="Técnica italiana em preparo de prato — imagem ilustrativa gerada por IA" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGjosA4AjlCMPonFy1ex2tU_RXpM7UmcrnMHODUHRv4HeBlcrz5qIWRg6rgq-1Jhyc3lRIWl_M4E2EO-s_XquDMEY-M7LooBQR3lL6JJgkf0VsfsQX4GsALbRvQAz2xe22ZLznyrCPZilb-3iH9wO36KJ58RecZFxFZUl6UqJT1PZm1wTsInr1xFlcyxbsrTnKoBd2yIVg1I6sOL-p1bIgixSU7oLuLgpXYFX1M25gpXvg-aVaJ10o0g">
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-primary mb-3">Técnica Italiana</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">O rigor da tradição italiana dá estrutura ao menu — execução precisa para que cada elemento do prato converse com o próximo.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+                <div class="order-2 md:order-1">
+                    <h3 class="font-label-caps text-label-caps text-secondary mb-4 tracking-widest uppercase">O Ambiente</h3>
+                    <h2 class="font-headline-md text-headline-md text-primary mb-6">Um espaço para a gastronomia ser protagonista</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Minimalismo sofisticado, materiais táteis e iluminação cuidadosa criam um refúgio no coração do Setor Marista — pensado para que o tempo desacelere durante a experiência do menu degustação.
+                    </p>
+                </div>
+                <div class="order-1 md:order-2 mb-8 md:mb-0">
+                    <div class="aspect-video w-full overflow-hidden bg-surface-container-high">
+                        <img class="w-full h-full object-cover" alt="Ambiente interno de restaurante minimalista — imagem ilustrativa gerada por IA, não é uma foto real do salão do Íz" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb0mE5fvWhrbNald4aA5HLezkjrQJLJUkaN0w4HuuDs4YjCNtS8S_DBh7aXt6HRfbaJ3Mr9vBpdrknWJvCqXYRHev0T3bS1uJOxSkjAmOr0nSahYOWDq99SBbBYGLFT9Rz2R9WxJErH9O-KzRU2uiRedp9vK4Jv7hIDN1HqewWDUynBuBAI8QxWQTckyyGoM3x8vEr_cF-USToipBcwxMyXpuYaCVP4nFTF86pafaqdM1NizOlb2CSaw">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" class="scroll-mt-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-20 md:py-32">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="font-label-caps text-label-caps text-secondary mb-4 tracking-[0.2em] uppercase block">Reservas</span>
+            <h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Reserve sua experiência</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+                O Íz não tem reserva on-line: a equipe confirma data, horário e disponibilidade diretamente pelo WhatsApp.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+            <div class="lg:col-span-7 bg-surface-container-low p-8 md:p-12 flex flex-col justify-center items-start">
+                <span class="material-symbols-outlined text-secondary text-4xl mb-6">restaurant</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary mb-4">Fale com a equipe do Íz</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    Conte quantas pessoas vão, data e horário de preferência. A equipe responde pelo WhatsApp com a disponibilidade do Menu Degustação.
+                </p>
+                <button onclick="abrirWhatsappGenerico('Olá! Gostaria de reservar uma mesa no Íz para o Menu Degustação.')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-caps text-label-caps uppercase px-8 py-4 hover:bg-on-surface-variant transition-colors">
+                    Reservar pelo WhatsApp
+                </button>
+            </div>
+            <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant/30 p-8 md:p-10 flex flex-col gap-6">
+                <div>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined">location_on</span> Endereço
+                    </h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-2">R. 1130, 25 - St. Marista<br>Goiânia - GO, 74180-090</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=R.%201130%2C%2025%20-%20St.%20Marista%2C%20Goi%C3%A2nia%20-%20GO%2C%2074180-090" target="_blank" rel="noopener" class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors underline underline-offset-4">Ver no mapa</a>
+                </div>
+                <div class="border-t border-outline-variant/30 pt-6">
+                    <h3 class="font-headline-sm text-headline-sm text-primary mb-4 flex items-center gap-2">
+                        <span class="material-symbols-outlined">schedule</span> Horário
+                    </h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Consulte horários e disponibilidade diretamente pelo WhatsApp.</p>
+                </div>
+                <div class="border-t border-outline-variant/30 pt-6 flex flex-col gap-3">
+                    <a href="https://wa.me/5562981310673" target="_blank" rel="noopener" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-[20px]">call</span> (62) 98131-0673
+                    </a>
+                    <a href="https://instagram.com/izrestaurante" target="_blank" rel="noopener" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-[20px]">photo_camera</span> @izrestaurante — 129,7 mil seguidores
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Floating WhatsApp CTA (mobile) -->
+<button onclick="abrirWhatsappGenerico()" aria-label="Fale no WhatsApp" class="md:hidden fixed bottom-[88px] right-6 z-40 bg-primary text-on-primary w-14 h-14 rounded-full flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.35)] active:scale-95 transition-transform">
+    <span class="material-symbols-outlined text-2xl">chat</span>
+</button>
+
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe glass-surface border-t border-outline-variant/30">
+    <button onclick="irParaMenu()" class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-5 py-2 transition-all duration-300">
+        <span class="material-symbols-outlined text-[24px]">restaurant_menu</span>
+        <span class="font-label-caps text-[10px] mt-1">Menu</span>
+    </button>
+    <button onclick="irParaReservas()" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 rounded-full px-3 py-2 transition-all">
+        <span class="material-symbols-outlined text-[24px]">event_available</span>
+        <span class="font-label-caps text-[10px] mt-1">Reservas</span>
+    </button>
+    <button onclick="abrirInstagram()" class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 rounded-full px-3 py-2 transition-all">
+        <span class="material-symbols-outlined text-[24px]">photo_camera</span>
+        <span class="font-label-caps text-[10px] mt-1">Instagram</span>
+    </button>
+</nav>
+
+<!-- Footer -->
+<footer id="footer-contato" class="w-full py-16 md:py-20 px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-6 bg-surface-container-high text-center mb-[76px] md:mb-0">
+    <div class="font-display-lg text-headline-sm text-primary">Íz por Ian Baiocchi</div>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Menu degustação de 3 etapas — Setor Marista, Goiânia.</p>
+    <div class="flex flex-col md:flex-row gap-4 items-center">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="https://wa.me/5562981310673" target="_blank" rel="noopener">WhatsApp (62) 98131-0673</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="https://instagram.com/izrestaurante" target="_blank" rel="noopener">Instagram @izrestaurante</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="https://www.google.com/maps/search/?api=1&query=R.%201130%2C%2025%20-%20St.%20Marista%2C%20Goi%C3%A2nia%20-%20GO%2C%2074180-090" target="_blank" rel="noopener">R. 1130, 25 - St. Marista, Goiânia - GO, 74180-090</a>
+    </div>
+    <p class="font-body-md text-body-md text-on-surface-variant text-sm opacity-70">© 2026 Íz por Ian Baiocchi, Goiânia - GO. Site demonstrativo de vitrine digital.</p>
+</footer>
+
+<script src="js/produtos-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
