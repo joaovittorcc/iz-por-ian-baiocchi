@@ -14,13 +14,16 @@
 </head>
 <body id="top" class="bg-background text-on-background font-body-md antialiased min-h-screen">
 
+<!-- Barra fixa: aviso de demonstração + navegação -->
+<div class="sticky top-0 z-[60]">
+
 <!-- Aviso de demonstração -->
-<div class="demo-nota text-xs text-center py-2 px-4 relative z-[60]">
+<div class="demo-nota text-xs text-center py-2 px-4">
     CARDÁPIO DEMONSTRATIVO — Pratos e fotos são exemplos ilustrativos do formato. O menu degustação real do Íz será cadastrado pela casa.
 </div>
 
 <!-- TopNavBar (Desktop) -->
-<nav class="hidden md:flex justify-between items-center w-full px-margin-desktop py-5 max-w-container-max mx-auto glass-surface top-0 sticky border-b border-outline-variant/30 z-50">
+<nav class="hidden md:flex justify-between items-center w-full px-margin-desktop py-5 max-w-container-max mx-auto glass-surface border-b border-outline-variant/30 z-50">
     <a href="#top" class="font-display-lg text-headline-sm tracking-tight text-primary hover:opacity-70 transition-opacity">Íz por Ian Baiocchi</a>
     <div class="flex gap-gutter items-center font-label-caps text-label-caps">
         <a class="text-on-surface-variant hover:text-primary transition-colors" href="#menu-container" onclick="irParaMenu(); return false;">Menu</a>
@@ -31,6 +34,8 @@
         Reservar pelo WhatsApp
     </button>
 </nav>
+
+</div>
 
 <!-- Hero / Home -->
 <header class="relative w-full h-[560px] md:h-[720px] min-h-[420px] flex items-end md:items-center justify-center overflow-hidden">
